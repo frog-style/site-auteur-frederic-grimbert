@@ -50,3 +50,4 @@ footer{background:var(--navy);color:#d9d2c3;border-top:3px solid var(--copper)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.js .reveal{opacity:1;transform:none}}
 @media(max-width:38rem){.bio p:first-of-type::first-letter{font-size:3.4rem}}
 .grid .info .btn{align-self:stretch;text-align:center}.grid .info .btn+.btn{margin-top:.5rem}
+.btns{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:auto}.btns .btn{margin:0}
