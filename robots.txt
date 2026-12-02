@@ -4,4 +4,4 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://frog-style.github.io/site-auteur-frederic-grimbert/sitemap.xml
+Sitemap: https://apps.frogstyle.fr/site-auteur-frederic-grimbert/sitemap.xml
