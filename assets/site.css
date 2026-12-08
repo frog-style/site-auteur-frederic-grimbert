@@ -66,3 +66,46 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #a8683f;outline-offset:3px;
 .hero{padding-top:clamp(2.5rem,7vw,5rem)}
 ::selection{background:#a8683f;color:#fff}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* Parcours en colonnes */
+.bio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.8rem 2.5rem;counter-reset:b;margin-top:1.4rem}
+.bio-item{counter-increment:b;border-top:2px solid var(--copper);padding-top:1rem}
+.bio-item .bio-h{margin-top:0;display:flex;align-items:baseline;gap:.7rem}
+.bio-item .bio-h::before{content:counter(b,decimal-leading-zero);font:.9rem Georgia,serif;color:var(--copper);letter-spacing:.08em}
+.bio-item p{max-width:none}
+@media(max-width:760px){.bio-grid{grid-template-columns:1fr}}
+
+/* Bandeau contact */
+.contact.cta{background:linear-gradient(135deg,#1f3350,#2c4569);color:#f6efe2;padding:2.6rem clamp(1.2rem,4vw,3rem);margin:2rem 0 3rem;border-radius:4px;border:0}
+.contact.cta h2,.contact.cta h3{color:#fff}
+.contact.cta p{color:#e7e0d1}
+.contact.cta .btn.primary{background:#e8bd96;color:#1f3350;border-color:#e8bd96;font-weight:600}
+.contact.cta .btn.primary:hover{background:#fff;border-color:#fff}
+.contact.cta .social{list-style:none;padding:0;margin:.6rem 0 0;display:flex;flex-wrap:wrap;gap:.6rem}
+.contact.cta .social a{display:inline-block;padding:.45rem .95rem;border:1px solid #e8bd9688;border-radius:2rem;color:#f6efe2;text-decoration:none;font-size:.95rem;transition:background .2s,color .2s}
+.contact.cta .social a:hover{background:#e8bd96;color:#1f3350}
+
+/* Mode sombre automatique */
+@media(prefers-color-scheme:dark){
+:root{--paper:#14192a;--ink:#ece6d8;--muted:#b8b2a3;--rule:#3a4256;--white:#1b2236;--accent:#e0a47a;--navy:#e8bd96;--copper:#d9955f}
+html,body{background:#14192a;color:#ece6d8}
+header{background:#14192a}
+.book,.appcard,.extract,.cover{background:#1b2236}
+.cover{background:linear-gradient(#222b44,#1b2236)}
+.extract{border-left-color:#d9955f}
+.extract .cite{color:#a9a395}
+.appcard{border-color:#3a4256;border-left-color:#d9955f}
+.btn{color:#ece6d8;border-color:#6b7490;background:transparent}
+.btn.buy{color:#e8bd96;border-color:#d9955f88}
+.btn:hover{background:#ece6d8;color:#14192a}
+.label{color:#e8bd96;background:#2a2230;border-color:#d9955f66}
+h1,h2,h3,.brand,.bio-h{color:#f4eee1}
+a{color:#e8bd96}
+footer{background:#0e1220}
+.free a{color:#e8bd96}
+.hero figure img{border-color:#d9955f}
+.contact.cta{background:linear-gradient(135deg,#1b2a47,#22355a)}
+input,textarea{background:#1b2236;color:#ece6d8;border-color:#3a4256}
+}
+.contact.cta .social a{background:transparent}
+.contact.cta .social a:hover{background:#e8bd96;color:#1f3350}
