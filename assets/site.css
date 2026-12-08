@@ -109,3 +109,8 @@ input,textarea{background:#1b2236;color:#ece6d8;border-color:#3a4256}
 }
 .contact.cta .social a{background:transparent}
 .contact.cta .social a:hover{background:#e8bd96;color:#1f3350}
+
+.newsletter{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem 2rem;margin:2rem 0;padding:1.8rem clamp(1.2rem,4vw,2.4rem);border:1px solid var(--rule);border-left:4px solid var(--copper);background:#fffdf7;border-radius:2px}
+.newsletter[hidden]{display:none}.newsletter h2{font-size:clamp(1.4rem,3.5vw,1.9rem);margin:.2rem 0 .5rem}.newsletter p{margin:0}.newsletter>div{flex:1 1 22rem}
+.newsletter .btn.primary{background:var(--navy);color:#fff;border-color:var(--navy)}
+@media(prefers-color-scheme:dark){.newsletter{background:#1b2236;border-color:#3a4256;border-left-color:#d9955f}.newsletter .btn.primary{background:#e8bd96;color:#14192a;border-color:#e8bd96}}
